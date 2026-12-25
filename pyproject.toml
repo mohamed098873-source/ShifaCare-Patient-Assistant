@@ -1,0 +1,17 @@
+[project]
+name = "shifacare-patient-assistant"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncpg>=0.32.0",
+    "fastapi[standard]>=0.168.0",
+    "greenlet>=3.5.6",
+    "openai>=3.68.0",
+    "pgvector>=0.5.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pymupdf>=2.3",
+    "sentence-transformers>=6.3.0",
+    "sqlalchemy>=2.1.10",
+    "streamlit>=1.68.0",
+]
